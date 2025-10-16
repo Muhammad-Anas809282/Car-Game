@@ -1,0 +1,51 @@
+body {
+  background-color: #f0f0f0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.road img {
+  position: absolute;
+  width: 100%;
+  height: 90%;
+}
+
+#car {
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  width: 250px;
+  height: 200px;
+  transition: left 0.05s linear;
+}
+
+.signal {
+  position: relative;
+  left: 64%;
+  top: 250px;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 100px;
+  background: #222;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.light {
+  width: 22px;
+  height: 22px;
+  margin: 10px auto;
+  border-radius: 50%;
+  background: grey;
+}
+
+#msg {
+  position: relative;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 20px;
+  font-weight: bold;
+}
